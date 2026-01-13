@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.notes-wrapper {
+  min-height: 100vh;
+  background: #eef2ff;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.notes-wrapper.dark {
+  background: #0f172a;
+}
+
+.notes-container {
+  max-width: 520px;
+  margin: auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.notes-wrapper.dark .notes-container {
+  background: #1e293b;
+  color: #fff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.theme-btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.search,
+textarea {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  height: 90px;
+  resize: none;
+}
+
+.add-btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 10px;
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #4338ca;
+}
+
+.notes-list {
+  margin-top: 20px;
+  display: grid;
+  gap: 12px;
+}
+
+.note-card {
+  background: #f8fafc;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.notes-wrapper.dark .note-card {
+  background: #334155;
+}
+
+.note-card p {
+  margin: 0;
+  font-size: 14px;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+.actions button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 5px;
+}
+
+/* 📱 Mobile */
+@media (max-width: 480px) {
+  .notes-container {
+    padding: 20px;
+  }
+}
+
+.developer {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.developer a {
+  color: #4f46e5;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.developer a:hover {
+  text-decoration: underline;
+}
+
+/* Dark mode support */
+.notes-wrapper.dark .developer a {
+  color: #a5b4fc;
+}
